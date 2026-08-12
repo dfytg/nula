@@ -62,7 +62,7 @@ thiserror = "2.0.18"
 tokio = { version = "1.52.3", default-features = false }
 tokio-socks = { version = "0.5", default-features = false, features = ["tokio"] }
 tokio-stream = { version = "0.1", default-features = false, features = ["sync"] }
-tokio-tungstenite = { version = "0.29.0", default-features = false }
+tokio-tungstenite = { version = "0.30.0", default-features = false }
 tracing = { version = "0.1.41", default-features = false, features = ["std", "attributes"] }
 tracing-subscriber = { version = "0.3.21", default-features = false, features = ["fmt", "ansi", "env-filter", "smallvec", "tracing-log"] }
 unicode-normalization = "0.1.25"
